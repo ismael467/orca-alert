@@ -1372,8 +1372,8 @@
       "bsc_0x9d7dae710545ccbe39cf7b5c4ebc55d116f05f44": {
         "first_seen": "2026-09-08T00:16:54.120374+00:00",
         "last_alert": "2026-09-08T00:16:54.120374+00:00",
-        "last_tvl": 150132.3309,
-        "last_vol_24h": 351657.396179088,
+        "last_tvl": 84991.2044,
+        "last_vol_24h": 414376.077025192,
         "alerted_decline": true,
         "name": "KGST / USDT 1%"
       },
@@ -1396,8 +1396,8 @@
       "bsc_0x8768c8969e177575e37435b8295afa2dfb231c86": {
         "first_seen": "2026-09-08T09:04:41.765289+00:00",
         "last_alert": "2026-09-08T09:04:41.765289+00:00",
-        "last_tvl": 575746.6866,
-        "last_vol_24h": 3115302.17863859,
+        "last_tvl": 574014.8785,
+        "last_vol_24h": 3533965.81847473,
         "alerted_decline": true,
         "name": "FXIon / USDT 0.25%"
       },
@@ -1988,8 +1988,8 @@
       "bsc_0x02eda8dbc97a0c9adfbbfab589430d76a7c7f5b6": {
         "first_seen": "2026-09-30T08:38:57.833890+00:00",
         "last_alert": "2026-09-30T08:38:57.833890+00:00",
-        "last_tvl": 228427.4365,
-        "last_vol_24h": 2282162.75329677,
+        "last_tvl": 260314.8319,
+        "last_vol_24h": 2123547.42203766,
         "alerted_decline": false,
         "name": "FXIon / WBNB 0.25%"
       },
@@ -2428,8 +2428,8 @@
       "bsc_0x64fa53217bde4179f54c9706de431b73814e92db": {
         "first_seen": "2026-12-08T19:25:34.658161+00:00",
         "last_alert": "2026-12-08T19:25:34.658161+00:00",
-        "last_tvl": 56285.9407,
-        "last_vol_24h": 202447.41031494,
+        "last_tvl": 75910.6458,
+        "last_vol_24h": 302164.465492721,
         "alerted_decline": false,
         "name": "EDEN / USDT 1%"
       },
@@ -2448,9 +2448,17 @@
         "last_vol_24h": 2216479.66274796,
         "alerted_decline": false,
         "name": "FQI / USDT 0.25%"
+      },
+      "bsc_0x764cf114f1838c22b138fb4dcdaad03a65c946a9": {
+        "first_seen": "2026-12-10T23:59:12.622733+00:00",
+        "last_alert": "2026-12-10T23:59:12.622733+00:00",
+        "last_tvl": 215743.2759,
+        "last_vol_24h": 450385.801840045,
+        "alerted_decline": false,
+        "name": "BID / WBNB 1%"
       }
     },
-    "qualifying_count": 0
+    "qualifying_count": 5
   },
   "orca": {
     "qualifying_count": 6,
@@ -2866,9 +2874,9 @@
       }
     }
   },
-  "last_run": "2026-12-10T07:08:39.288318+00:00",
+  "last_run": "2026-12-10T23:59:12.622733+00:00",
   "uniswap_ethereum": {
-    "qualifying_count": 1,
+    "qualifying_count": 0,
     "alerted_pools": {
       "0xf763bb342eb3d23c02ccb86312422fe0c1c17e94": {
         "first_seen": "2026-06-17T16:11:21.003437+00:00",
@@ -3591,15 +3599,15 @@
     "alerted_pools": {
       "0x422e586c906eb241f784b4f5a633c2c7e59a2f54": {
         "first_seen": "2026-06-19T20:21:58.951019+00:00",
-        "last_tvl": 5844780.046181166,
-        "last_vol_24h": 4539825.19295566,
+        "last_tvl": 5678699.875658588,
+        "last_vol_24h": 3388780.22915947,
         "alerted_decline": true,
         "name": "WHYPE/USDC (0.30%)"
       },
       "0x6c9a33e3b592c0d65b3ba59355d5be0d38259285": {
         "first_seen": "2026-06-19T20:21:58.951019+00:00",
-        "last_tvl": 14102306.33292597,
-        "last_vol_24h": 63872929.52382209,
+        "last_tvl": 13641294.029920667,
+        "last_vol_24h": 50088823.8476591,
         "alerted_decline": true,
         "name": "WHYPE/USDC (0.05%)"
       },
@@ -3619,8 +3627,8 @@
       },
       "0xaf80230eb13222db743c21762f65a046bb5f5437": {
         "first_seen": "2026-06-19T20:21:58.951019+00:00",
-        "last_tvl": 900884.6956401306,
-        "last_vol_24h": 537012.3876639598,
+        "last_tvl": 869979.3364038394,
+        "last_vol_24h": 410309.5118829102,
         "alerted_decline": true,
         "name": "WHYPE/UETH (0.30%)"
       },
@@ -3640,22 +3648,22 @@
       },
       "0xbd19e19e4b70eb7f248695a42208bc1edbbfb57d": {
         "first_seen": "2026-06-19T20:21:58.951019+00:00",
-        "last_tvl": 511355.1215536699,
-        "last_vol_24h": 1550386.9958974547,
+        "last_tvl": 443821.84073262924,
+        "last_vol_24h": 1564634.3215916255,
         "alerted_decline": true,
         "name": "WHYPE/USD₮0 (0.05%)"
       },
       "0x0d6ecb912b6ee160e95bc198b618acc1bcb92525": {
         "first_seen": "2026-06-19T20:21:58.951019+00:00",
-        "last_tvl": 4973531.198817592,
-        "last_vol_24h": 2178490.623585322,
+        "last_tvl": 4791886.92975691,
+        "last_vol_24h": 1692872.6292040194,
         "alerted_decline": true,
         "name": "WHYPE/UBTC (0.30%)"
       },
       "0xc477f349f2912e034eac45bc41ec1f643580db2e": {
         "first_seen": "2026-06-20T01:38:00.929917+00:00",
-        "last_tvl": 311785.52287258086,
-        "last_vol_24h": 1452871.7748013532,
+        "last_tvl": 297507.9591054631,
+        "last_vol_24h": 172967.44546948638,
         "alerted_decline": true,
         "name": "USOL/WHYPE (0.30%)"
       },
@@ -3675,15 +3683,15 @@
       },
       "0xa4abf3edc4c470675c2dfd01b7e23a81a89cf24e": {
         "first_seen": "2026-06-27T00:01:00.409949+00:00",
-        "last_tvl": 408891.0338358838,
+        "last_tvl": 407684.246675242,
         "last_vol_24h": 314237.75903598417,
         "alerted_decline": true,
         "name": "UBTC/USDC (0.30%)"
       },
       "0x78cc152a531dbde2f3fe7001ad659fa120fa893b": {
         "first_seen": "2026-07-06T13:07:10.842352+00:00",
-        "last_tvl": 246988.30966468903,
-        "last_vol_24h": 121839.53182059676,
+        "last_tvl": 235428.59406244467,
+        "last_vol_24h": 113284.93292053083,
         "alerted_decline": true,
         "name": "UPUMP/WHYPE (0.30%)"
       },
@@ -3724,14 +3732,14 @@
       },
       "0x6d6e9d95c40cd9041c71b620177ddce33a3137f6": {
         "first_seen": "2026-07-07T01:26:52.108674+00:00",
-        "last_tvl": 195763.60429214867,
-        "last_vol_24h": 103680.53629001386,
+        "last_tvl": 187318.26913182353,
+        "last_vol_24h": 65483.09204894559,
         "alerted_decline": true,
         "name": "WHYPE/XAUt0 (0.30%)"
       },
       "0x6ae099fd8695c51f94954f93ca3fcb6c9bddb2a4": {
         "first_seen": "2026-07-07T01:26:52.108674+00:00",
-        "last_tvl": 445066.6724566945,
+        "last_tvl": 428864.5909119973,
         "last_vol_24h": 85963.8335829751,
         "alerted_decline": true,
         "name": "UBTC/UETH (0.30%)"
@@ -4012,7 +4020,7 @@
     }
   },
   "raydium": {
-    "qualifying_count": 1,
+    "qualifying_count": 2,
     "alerted_pools": {
       "AHNN6JmvaGG6XUoSg7sEr38gRYDB2jTbUvqXVuqaRHpq": {
         "first_seen": "2026-06-17T20:05:29.798021+00:00",
@@ -4030,8 +4038,8 @@
       },
       "w7SGmPeXoMCsjvXqgsAmUn56uypyDsjAtsxeVkaiqxa": {
         "first_seen": "2026-06-17T20:05:29.798021+00:00",
-        "last_tvl": 849375.91,
-        "last_vol_24h": 274934.3438417809,
+        "last_tvl": 810491.66,
+        "last_vol_24h": 204661.75560486355,
         "alerted_decline": true,
         "name": "COINx/USDC (0.80%)"
       },
@@ -5213,9 +5221,9 @@
       },
       "EkpbWmPzrzFsv2xkJRdvWs61aRuDBVdrJK7WQmctBFnB": {
         "first_seen": "2026-10-29T00:17:37.276540+00:00",
-        "last_tvl": 277807.93,
-        "last_vol_24h": 606947.5655948458,
-        "alerted_decline": false,
+        "last_tvl": 290465.18,
+        "last_vol_24h": 151619.64890815795,
+        "alerted_decline": true,
         "name": "AVGOx/USDC (1.00%)"
       },
       "DpzGDvRfwDk4xfydfjRoSeE9fm1mQnTd3zQaSKhw1oE6": {
@@ -5442,300 +5450,248 @@
       "name": "SOL/arc (0.16%)",
       "apr": 283.1170918041858,
       "fees_day_1k": 7.756632652169474,
-      "rsi": 48.54459066898144,
+      "rsi": 43.22653562738921,
       "lp_score": 60,
       "apr_rango": null,
       "vol_tvl": 4.847895407605921,
       "source": "",
       "dex": "Orca",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "AgeSxtVWWMojFWYNrXKnVp9cFuC5CQ7M4rzmrseLxfUj": {
       "name": "USDC/SPX (0.30%)",
       "apr": 259.06364554626913,
       "fees_day_1k": 7.097634124555317,
-      "rsi": 50.41101779079881,
+      "rsi": 42.57016041850955,
       "lp_score": 50,
       "apr_rango": null,
       "vol_tvl": 2.365878041518439,
       "source": "",
       "dex": "Orca",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "FfQtSPNUSTDZwNBhJLgpVPG95ediXfeFnfZnoGPELKML": {
       "name": "SOL/PUPS (2.00%)",
       "apr": 547.1194659075835,
       "fees_day_1k": 14.989574408426947,
-      "rsi": 48.54459066898144,
+      "rsi": 43.22653562738921,
       "lp_score": 10,
       "apr_rango": null,
       "vol_tvl": 0.7494787204213472,
       "source": "",
       "dex": "Orca",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "4nAiqm5QiZiwh1sMpmuJJdVUH12Fst2kPPzApNfppQGd": {
       "name": "SOL/SAMO (1.00%)",
       "apr": 309.68730235566574,
       "fees_day_1k": 8.484583626182623,
-      "rsi": 48.54459066898144,
+      "rsi": 43.22653562738921,
       "lp_score": 10,
       "apr_rango": null,
       "vol_tvl": 0.8484583626182622,
       "source": "",
       "dex": "Orca",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ": {
       "name": "SOL/JTO (0.30%)",
       "apr": 261.26261311904074,
       "fees_day_1k": 7.157879811480567,
-      "rsi": 48.54459066898144,
+      "rsi": 43.22653562738921,
       "lp_score": 40,
       "apr_rango": null,
       "vol_tvl": 2.385959937160189,
       "source": "",
       "dex": "Orca",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "H6dRN9PVGHjGt1sxttHJR5Jk5mrMSTRsfSUo68WfLaU8": {
       "name": "SOL/FAT (0.16%)",
       "apr": 241.16181452213831,
       "fees_day_1k": 6.60717300060653,
-      "rsi": 48.54459066898144,
+      "rsi": 43.22653562738921,
       "lp_score": 50,
       "apr_rango": null,
       "vol_tvl": 4.129483125379081,
       "source": "",
       "dex": "Orca",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x422e586c906eb241f784b4f5a633c2c7e59a2f54": {
       "name": "WHYPE/USDC (0.30%)",
-      "apr": 83.86967688719444,
-      "fees_day_1k": 2.3301947158414644,
+      "apr": 65.26433951336827,
+      "fees_day_1k": 1.7902584940359028,
       "rsi": null,
       "lp_score": 30,
       "apr_rango": null,
-      "vol_tvl": 0.7767315719471546,
+      "vol_tvl": 0.5967528313453009,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x78cc152a531dbde2f3fe7001ad659fa120fa893b": {
       "name": "UPUMP/WHYPE (0.30%)",
-      "apr": 53.748052519781076,
-      "fees_day_1k": 1.4799024130252068,
+      "apr": 52.636229804697074,
+      "fees_day_1k": 1.4435578656662666,
       "rsi": null,
       "lp_score": 10,
       "apr_rango": null,
-      "vol_tvl": 0.49330080434173557,
+      "vol_tvl": 0.48118595522208885,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0xaf80230eb13222db743c21762f65a046bb5f5437": {
       "name": "WHYPE/UETH (0.30%)",
-      "apr": 64.48803965942548,
-      "fees_day_1k": 1.7882834182760143,
+      "apr": 51.594729602621626,
+      "fees_day_1k": 1.4148939913181346,
       "rsi": null,
       "lp_score": 15,
       "apr_rango": null,
-      "vol_tvl": 0.5960944727586713,
+      "vol_tvl": 0.47163133043937827,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x0d6ecb912b6ee160e95bc198b618acc1bcb92525": {
       "name": "WHYPE/UBTC (0.30%)",
-      "apr": 46.37023256342516,
-      "fees_day_1k": 1.3140506431948613,
+      "apr": 38.646954808229616,
+      "fees_day_1k": 1.0598367536751738,
       "rsi": null,
       "lp_score": 20,
       "apr_rango": null,
-      "vol_tvl": 0.43801688106495373,
+      "vol_tvl": 0.35327891789172455,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0xc477f349f2912e034eac45bc41ec1f643580db2e": {
       "name": "USOL/WHYPE (0.30%)",
-      "apr": 517.8019213843028,
-      "fees_day_1k": 13.979530814153033,
+      "apr": 63.62221099755008,
+      "fees_day_1k": 1.7441628720410614,
       "rsi": null,
-      "lp_score": 70,
+      "lp_score": 10,
       "apr_rango": null,
-      "vol_tvl": 4.659843604717678,
+      "vol_tvl": 0.581387624013687,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0xa4abf3edc4c470675c2dfd01b7e23a81a89cf24e": {
       "name": "UBTC/USDC (0.30%)",
       "apr": 80.92362728919367,
-      "fees_day_1k": 2.3055366811646167,
+      "fees_day_1k": 2.3123613060744788,
       "rsi": null,
       "lp_score": 20,
       "apr_rango": null,
-      "vol_tvl": 0.7685122270548722,
+      "vol_tvl": 0.7707871020248263,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x6d6e9d95c40cd9041c71b620177ddce33a3137f6": {
       "name": "WHYPE/XAUt0 (0.30%)",
-      "apr": 56.76680024653445,
-      "fees_day_1k": 1.5888633129468608,
+      "apr": 38.12676286980165,
+      "fees_day_1k": 1.0487459501805847,
       "rsi": null,
       "lp_score": 0,
       "apr_rango": null,
-      "vol_tvl": 0.5296211043156202,
+      "vol_tvl": 0.34958198339352825,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x6ae099fd8695c51f94954f93ca3fcb6c9bddb2a4": {
       "name": "UBTC/UETH (0.30%)",
       "apr": 20.60394544075774,
-      "fees_day_1k": 0.5794446466310471,
+      "fees_day_1k": 0.6013354942652387,
       "rsi": null,
       "lp_score": 10,
       "apr_rango": null,
-      "vol_tvl": 0.19314821554368236,
+      "vol_tvl": 0.20044516475507956,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0xbd19e19e4b70eb7f248695a42208bc1edbbfb57d": {
       "name": "WHYPE/USD₮0 (0.05%)",
-      "apr": 54.84027689234788,
-      "fees_day_1k": 1.5159591940595554,
+      "apr": 64.25580624362264,
+      "fees_day_1k": 1.7626828808253772,
       "rsi": null,
-      "lp_score": 55,
+      "lp_score": 50,
       "apr_rango": null,
-      "vol_tvl": 3.0319183881191103,
+      "vol_tvl": 3.5253657616507548,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x6c9a33e3b592c0d65b3ba59355d5be0d38259285": {
       "name": "WHYPE/USDC (0.05%)",
-      "apr": 81.02616076976027,
-      "fees_day_1k": 2.264627076448198,
+      "apr": 66.90649201800429,
+      "fees_day_1k": 1.8359264061677292,
       "rsi": null,
       "lp_score": 70,
       "apr_rango": null,
-      "vol_tvl": 4.529254152896396,
+      "vol_tvl": 3.6718528123354583,
       "source": "",
       "dex": "ProjectX",
       "chain": "HyperEVM",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "bsc_0x8768c8969e177575e37435b8295afa2dfb231c86": {
       "name": "FXIon / USDT 0.25%",
-      "apr": 1339.149225042598,
-      "fees_day_1k": 36.689019864180764,
+      "apr": 561.7874954365301,
+      "fees_day_1k": 15.391438231137808,
       "rsi": null,
       "lp_score": 65,
       "apr_rango": null,
-      "vol_tvl": 5.410890329279387,
+      "vol_tvl": 6.156575292455124,
       "source": "",
       "dex": "PancakeSwap V3",
       "chain": "BSC",
-      "last_seen": "2026-12-09T17:51:06.062849+00:00"
-    },
-    "bsc_0x14ca9d552ed2cf0d5dfd1f89bc6793a464e2ed16": {
-      "name": "MarsCoin / USDT 0.25%",
-      "apr": 508.7498256255456,
-      "fees_day_1k": 13.93835138700125,
-      "rsi": null,
-      "lp_score": 50,
-      "apr_rango": null,
-      "vol_tvl": 4.970888498260281,
-      "source": "",
-      "dex": "PancakeSwap V3",
-      "chain": "BSC",
-      "last_seen": "2026-12-09T17:51:06.062849+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "bsc_0x02eda8dbc97a0c9adfbbfab589430d76a7c7f5b6": {
       "name": "FXIon / WBNB 0.25%",
-      "apr": 1744.4676172920608,
-      "fees_day_1k": 47.79363335046742,
+      "apr": 744.3821039570066,
+      "fees_day_1k": 20.394030245397445,
       "rsi": null,
       "lp_score": 50,
       "apr_rango": null,
-      "vol_tvl": 9.990755875320476,
+      "vol_tvl": 8.157612098158976,
       "source": "",
       "dex": "PancakeSwap V3",
       "chain": "BSC",
-      "last_seen": "2026-12-09T17:51:06.062849+00:00"
-    },
-    "bsc_0x8fa0390d1b4cb3cca4b66df1db975b931e653b66": {
-      "name": "EWJB / USDT 0.25%",
-      "apr": 830.2873511858193,
-      "fees_day_1k": 22.747598662625187,
-      "rsi": null,
-      "lp_score": 40,
-      "apr_rango": null,
-      "vol_tvl": 1.7875442095092728,
-      "source": "",
-      "dex": "PancakeSwap V3",
-      "chain": "BSC",
-      "last_seen": "2026-12-09T17:51:06.062849+00:00"
-    },
-    "bsc_0x3811dc1ddc9667c1f23ea5a7637c62634c3063ad": {
-      "name": "FQI / USDT 0.25%",
-      "apr": 611.096838696949,
-      "fees_day_1k": 16.742379142382163,
-      "rsi": null,
-      "lp_score": 60,
-      "apr_rango": null,
-      "vol_tvl": 6.696951656952865,
-      "source": "",
-      "dex": "PancakeSwap V3",
-      "chain": "BSC",
-      "last_seen": "2026-12-09T17:51:06.062849+00:00"
-    },
-    "0x67a11022b7b6ed66f81233f6c8ed6e48f7826530": {
-      "name": "USDC / VVV 0.3%",
-      "apr": 738.2238051247767,
-      "fees_day_1k": 20.225309729445936,
-      "rsi": 55.84111732990728,
-      "lp_score": 50,
-      "apr_rango": null,
-      "vol_tvl": 1.147633805154145,
-      "source": "",
-      "dex": "Uniswap V3",
-      "chain": "Base",
-      "last_seen": "2026-12-09T17:51:06.062849+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "w7SGmPeXoMCsjvXqgsAmUn56uypyDsjAtsxeVkaiqxa": {
       "name": "COINx/USDC (0.80%)",
-      "apr": 94.51745251034043,
-      "fees_day_1k": 2.589519246858642,
+      "apr": 73.73456148052193,
+      "fees_day_1k": 2.020124972069094,
       "rsi": null,
-      "lp_score": 55,
+      "lp_score": 45,
       "apr_rango": null,
-      "vol_tvl": 0.32368982991497947,
+      "vol_tvl": 0.25251556025248123,
       "source": "",
       "dex": "Raydium",
       "chain": "Solana",
-      "last_seen": "2026-12-10T07:08:39.288318+00:00"
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     },
     "0x4628a0a564debfc8798eb55db5c91f2200486c24": {
       "name": "RNDR / WETH 0.3%",
@@ -5749,6 +5705,58 @@
       "dex": "Uniswap V3",
       "chain": "Ethereum",
       "last_seen": "2026-12-10T07:08:39.288318+00:00"
+    },
+    "bsc_0x9d7dae710545ccbe39cf7b5c4ebc55d116f05f44": {
+      "name": "KGST / USDT 1%",
+      "apr": 1779.5637699445883,
+      "fees_day_1k": 48.75517177930379,
+      "rsi": null,
+      "lp_score": 50,
+      "apr_rango": null,
+      "vol_tvl": 4.875517177930378,
+      "source": "",
+      "dex": "PancakeSwap V3",
+      "chain": "BSC",
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
+    },
+    "bsc_0x64fa53217bde4179f54c9706de431b73814e92db": {
+      "name": "EDEN / USDT 1%",
+      "apr": 1452.892789180344,
+      "fees_day_1k": 39.8052818953519,
+      "rsi": null,
+      "lp_score": 50,
+      "apr_rango": null,
+      "vol_tvl": 3.9805281895351894,
+      "source": "",
+      "dex": "PancakeSwap V3",
+      "chain": "BSC",
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
+    },
+    "bsc_0x764cf114f1838c22b138fb4dcdaad03a65c946a9": {
+      "name": "BID / WBNB 1%",
+      "apr": 761.9742352842267,
+      "fees_day_1k": 20.876006446143197,
+      "rsi": null,
+      "lp_score": 40,
+      "apr_rango": null,
+      "vol_tvl": 2.08760064461432,
+      "source": "",
+      "dex": "PancakeSwap V3",
+      "chain": "BSC",
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
+    },
+    "EkpbWmPzrzFsv2xkJRdvWs61aRuDBVdrJK7WQmctBFnB": {
+      "name": "AVGOx/USDC (1.00%)",
+      "apr": 190.52619060301572,
+      "fees_day_1k": 5.219895632959335,
+      "rsi": null,
+      "lp_score": 40,
+      "apr_rango": null,
+      "vol_tvl": 0.5219890690793229,
+      "source": "",
+      "dex": "Raydium",
+      "chain": "Solana",
+      "last_seen": "2026-12-10T23:59:12.622733+00:00"
     }
   },
   "last_summary_slot": "2026-12-07T00",
